@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #10B981;
+  --color-secondary: #F59E0B;
+  --color-bg-cream: #F8F9FA;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-gray-800 bg-white;
+  }
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-md border-b border-gray-100 sticky top-0 z-50;
+}
+
+.btn-primary {
+  @apply bg-primary hover:bg-emerald-600 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 shadow-lg shadow-emerald-200 active:scale-95 cursor-pointer inline-block;
+}
+
+.btn-secondary {
+  @apply bg-secondary hover:bg-amber-600 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 shadow-lg shadow-amber-200 active:scale-95 cursor-pointer inline-block;
+}
+
+.btn-outline {
+  @apply border-2 border-primary text-primary hover:bg-primary hover:text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 active:scale-95 cursor-pointer inline-block;
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-xl;
+}
+
+.section-padding {
+  @apply py-16 md:py-24;
+}
